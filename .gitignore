@@ -1,0 +1,10 @@
+.cache/
+*.pte
+*.bin
+*.so
+qnn_llama_runner
+qnn_llama_runner.zip
+build_*/
+__pycache__/
+*.pyc
+.DS_Store
